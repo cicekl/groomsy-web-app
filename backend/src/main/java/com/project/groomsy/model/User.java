@@ -1,6 +1,8 @@
 package com.project.groomsy.model;
 
 import jakarta.persistence.Entity;
+import jakarta.persistence.EnumType;
+import jakarta.persistence.Enumerated;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
@@ -18,6 +20,7 @@ public class User {
     private String lastName;
     private String email;
     private String phoneNumber;
+    @Enumerated(EnumType.STRING)
     private UserRole userRole;
 
     protected User() {}

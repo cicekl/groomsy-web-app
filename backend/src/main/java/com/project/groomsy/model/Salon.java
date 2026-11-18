@@ -6,6 +6,8 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import jakarta.persistence.JoinColumn;
+import jakarta.persistence.ManyToOne;
 import jakarta.persistence.OneToMany;
 import jakarta.persistence.OneToOne;
 
@@ -23,6 +25,10 @@ public class Salon {
 
     @OneToMany (mappedBy = "salon")
     private List<Service> services;
+
+    @ManyToOne
+    @JoinColumn(name = "owner_id")
+    private ServiceProvider owner;
 
     public String getName() {
         return name;
@@ -56,7 +62,8 @@ public class Salon {
         this.services = services;
     }
 
-    @OneToOne (mappedBy = "address_id")
+    @OneToOne 
+    @JoinColumn(name = "address_id")
     private Address address;
 
     public Address getAddress() {
