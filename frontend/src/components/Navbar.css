@@ -1,0 +1,32 @@
+.navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 111px;
+    padding: 10px 30px;
+    background-color: #F3F9FB;
+    gap: 40px;
+}
+
+.navbar-logo img {
+    width: 320px;
+    height: auto;
+    display: block;
+}
+
+.navbar-links {
+    display: flex;
+    font-size: 18px;
+    font-size: 500;
+    gap: 40px;
+    align-items: center;
+    padding: 10px 50px;
+}
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+}

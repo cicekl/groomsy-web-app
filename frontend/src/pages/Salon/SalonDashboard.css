@@ -1,0 +1,214 @@
+.salon-dashboard {
+    height: 100dvh;
+    background-color: #F3F9FB;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.salon-dashboard-content {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0 40px 40px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+}
+
+.salon-dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 30px;
+    margin-top: 30px;
+    overflow-y: auto;
+    min-height: 0;
+}
+
+.owner-salons-section,
+.employees-section {
+    background-color: white;
+    border: 1px solid #D4D4D4;
+    border-radius: 16px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.owner-salons-section h2,
+.employees-section h2 {
+    color: #1D404D;
+    font-size: 22px;
+    font-weight: 500;
+    margin: 0 0 25px;
+}
+
+.salon-dashboard-empty {
+    flex: 1;
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.salon-dashboard-empty h3 {
+    color: #1D404D;
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.salon-dashboard-empty p {
+    color: #777;
+    font-size: 15px;
+    margin: 0;
+}
+
+.owner-salons-list,
+.employees-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 1;
+}
+
+.owner-salon-card {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid #D4D4D4;
+    border-radius: 12px;
+}
+
+.owner-salon-card.selected {
+    background-color: #F3F9FB;
+    border-color: #1D404D;
+}
+
+.owner-salon-select {
+    display: flex;
+    width: 100%;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #1D404D;
+    text-align: left;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.owner-salon-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.owner-salon-info h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 8px;
+}
+
+.owner-salon-info span {
+    color: #777;
+    font-size: 14px;
+}
+
+.owner-salon-card p {
+    color: #777;
+    font-size: 15px;
+    margin: 0;
+}
+
+.owner-salon-card > button:last-child {
+    width: 100%;
+}
+
+.salon-add-button {
+    width: 100%;
+    padding: 17px;
+    border: 1px dashed #8DB0BD;
+    border-radius: 12px;
+    background-color: transparent;
+    color: #1D404D;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.salon-add-button:hover {
+    background-color: #F3F9FB;
+    border-color: #1D404D;
+}
+
+.employee-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid #D4D4D4;
+    border-radius: 12px;
+}
+
+.employee-info {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.employee-info h3 {
+    color: #1D404D;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 5px;
+}
+
+.employee-info p {
+    color: #777;
+    font-size: 14px;
+    margin: 0;
+}
+
+.employee-salon-name {
+    color: #777;
+    font-size: 15px;
+    margin: -15px 0 25px;
+}
+
+@media (max-width: 900px) {
+    .salon-dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .salon-dashboard-content {
+        padding: 0 15px 20px;
+    }
+
+    .owner-salons-section,
+    .employees-section {
+        padding: 20px;
+    }
+
+    .employee-card {
+        flex-wrap: wrap;
+    }
+}
+
+.salon-dashboard-error {
+    color: #C0392B;
+
+}
+
+.salon-dashboard-loading {
+    color: #777;
+
+}

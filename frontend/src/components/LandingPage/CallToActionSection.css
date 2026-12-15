@@ -1,0 +1,38 @@
+.cta-section {
+    background-color: #F3F9FB;
+    padding: 60px 7%;
+}
+
+.cta-container {
+    background-color: #F7D81C;
+    border-radius: 30px;
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.cta-container span {
+    font-size: 18px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.cta-container h2 {
+    font-weight: 500;
+    font-size: 26px;
+    margin: 30px 0;
+}
+
+.cta-container p {
+    font-size: 18px;
+    color: #878282;
+    max-width: 700px;
+    margin: 0 auto 30px;
+    line-height: 1.5;
+}
+
+.cta-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}

@@ -1,0 +1,123 @@
+.salon-price-modal {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: 550px;
+    max-width: calc(100% - 30px);
+    max-height: 85dvh;
+    box-sizing: border-box;
+    padding: 35px;
+    border: none;
+    border-radius: 16px;
+    background-color: white;
+    color: #1D404D;
+    overflow-y: auto;
+}
+
+.salon-price-modal::backdrop {
+    background-color: rgba(0, 0, 0, 0.45);
+}
+
+.salon-price-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.salon-price-modal-header h2 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.salon-price-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    color: #1D404D;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.salon-price-subtitle {
+    color: #777777;
+    font-size: 15px;
+    margin: 10px 0 25px;
+}
+
+.salon-price-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.salon-price-service {
+    padding: 20px;
+    border: 1px solid #D4D4D4;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.salon-price-service-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.salon-price-service-header h3 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.salon-price-service-header strong {
+    font-size: 17px;
+    white-space: nowrap;
+}
+
+.salon-price-service p {
+    margin: 0;
+    color: #777777;
+    font-size: 14px;
+}
+
+.salon-price-duration {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #777777;
+    font-size: 14px;
+}
+
+.salon-price-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 25px;
+}
+
+.salon-price-empty {
+    padding: 30px 15px;
+    text-align: center;
+}
+
+.salon-price-empty p {
+    color: #777777;
+    font-size: 14px;
+}
+
+.salon-price-error {
+    color: #B91C1C;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .salon-price-modal {
+        padding: 20px;
+    }
+}

@@ -1,0 +1,65 @@
+.add-pet-modal {
+    width: 480px;
+    max-width: calc(100% - 32px);
+    max-height: 90dvh;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 16px;
+    padding: 0;
+    margin: auto;
+    background-color: #F3F9FB;
+    overflow-y: auto;
+}
+
+.add-pet-modal::backdrop {
+    background-color: rgba(0, 0, 0, 0.45);
+}
+
+.add-pet-modal-content {
+    position: relative;
+    padding: 35px;
+}
+
+.add-pet-modal-content h2 {
+    color: #1D404D;
+    font-size: 28px;
+    margin: 0 0 10px;
+}
+
+.add-pet-modal-content > p {
+    color: #777777;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.add-pet-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    border: none;
+    background: transparent;
+    color: #1D404D;
+    cursor: pointer;
+}
+
+.add-pet-modal select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    border: 1px solid #AAAAAA;
+    border-radius: 12px;
+    background-color: white;
+    font-size: 16px;
+    font-family: inherit;
+    color: #1D404D;
+}
+
+.add-pet-modal select:focus {
+    outline: none;
+    border-color: #1D404D;
+}
+
+.add-pet-modal .profile-form button {
+    width: 100%;
+    margin-top: 10px;
+}

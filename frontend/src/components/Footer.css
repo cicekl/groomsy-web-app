@@ -1,0 +1,48 @@
+.footer {
+    background-color: white;
+    padding: 50px 5% 25px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.footer-brand {
+    width: 40%;
+}
+
+.footer-brand img {
+    width: 300px;
+    height: auto;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.footer-brand p {
+    font-size: 16px;
+    line-height: 1.5;
+    max-width: 350px;
+}
+
+.footer-column h4 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.footer-column a {
+    display: block;
+    color: #808080;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 14px;
+    color: #808080;
+}

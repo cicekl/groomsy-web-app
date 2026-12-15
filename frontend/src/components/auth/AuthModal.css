@@ -1,0 +1,140 @@
+.auth-modal {
+    width: 480px;
+    max-width: calc(100% - 32px);
+    max-height: 90dvh;
+    margin: auto;
+    padding: 0;
+    border: none;
+    border-radius: 16px;
+    background-color: #F1F9FA;
+    overflow-y: auto;
+}
+
+.auth-modal::backdrop {
+    background-color: rgba(0, 0, 0, 0.45);
+}
+
+.auth-modal-content {
+    position: relative;
+    padding: 35px;
+}
+
+.auth-modal-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: transparent;
+    border: none;
+    color: #1D414B;
+    cursor: pointer;
+}
+
+.auth-form h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1D414B;
+    margin-bottom: 25px;
+}
+
+
+.role-selector {
+    display: flex;
+    background-color: #EAEAEA;
+    border-radius: 12px;
+    padding: 4px;
+    margin-bottom: 25px;
+}
+
+.role-selector button {
+    flex: 1;
+    padding: 12px 8px;
+    border: none;
+    border-radius: 10px;
+    background-color: transparent;
+    color: #555555;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.role-selector button.active {
+    background-color: white;
+    color: #1D414B;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+
+.auth-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.auth-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.auth-input-group label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #1D414B;
+}
+
+.auth-input-group input {
+    width: 100%;
+    padding: 14px 16px;
+    background-color: white;
+    border: 1px solid #D4D4D4;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.auth-input-group input::placeholder {
+    color: #A0A0A0;
+}
+
+.auth-input-group input:focus {
+    outline: none;
+    border-color: #1D414B;
+}
+
+.auth-form .primary-button {
+    width: 100%;
+    padding: 16px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+.auth-switch {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #DDDDDD;
+    text-align: center;
+    font-size: 14px;
+    color: #777777;
+}
+
+.auth-switch button {
+    background: none;
+    border: none;
+    color: #1D414B;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.success-message {
+    color: #15803d;
+    font-size: 14px;
+    text-align: center;
+}
+
+.error-message {
+    color: #b91c1c;
+    font-size: 14px;
+    text-align: center;
+}

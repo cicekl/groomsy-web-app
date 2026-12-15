@@ -21,6 +21,10 @@ public class Service {
     private String shortDescription;
     private BigDecimal price;
     private Integer duration;
+
+    public Long getId() {
+    return id;
+    }
     public String getName() {
         return name;
     }

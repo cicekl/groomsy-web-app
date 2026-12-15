@@ -1,0 +1,60 @@
+.salon-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.salon-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.salon-empty-state {
+    background-color: white;
+    padding: 65px 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+    min-height: 100%;
+    box-sizing: border-box;
+    padding: 65px 25px;
+    justify-content: center;
+
+}
+
+.salon-empty-state h3 {
+    font-size: 22px;
+    color: #1D404D;
+    margin: 0;
+}
+
+.salon-empty-state p {
+    font-size: 15px;
+    color: #777777;
+    margin: 0;
+}
+
+.salon-list {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    background-color: white;
+    border-radius: 16px;
+}
+
+@media (max-width: 1000px) {
+    .salon-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .salon-grid {
+        grid-template-columns: 1fr;
+    }
+}

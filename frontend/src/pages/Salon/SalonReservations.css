@@ -1,0 +1,180 @@
+.salon-reservations-content {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+}
+.salon-appointments-list {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.salon-appointment-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.salon-appointment-date {
+    color: #777;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin: 0 0 5px;
+}
+
+.salon-appointment-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: white;
+    border: 1px solid #D4D4D4;
+    border-radius: 20px;
+    padding: 16px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.salon-appointment-indicator {
+    width: 6px;
+    min-height: 48px;
+    align-self: stretch;
+    border-radius: 10px;
+    background-color: #F7D81C;
+    flex-shrink: 0;
+}
+
+.salon-appointment-time {
+    color: #1D404D;
+    font-size: 17px;
+    font-weight: 600;
+    min-width: 55px;
+}
+
+.salon-appointment-info {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    overflow-wrap: anywhere;
+}
+
+.salon-appointment-pet {
+    font-size: 16px;
+    color: #777;
+}
+
+.salon-appointment-pet strong {
+    color: #1D404D;
+    font-weight: 600;
+}
+
+.salon-appointment-info p {
+    color: #777;
+    font-size: 14px;
+    margin: 0;
+}
+
+.salon-appointment-info .salon-appointment-note {
+    font-size: 13px;
+    font-style: italic;
+}
+
+.salon-appointment-price {
+    font-size: 16px;
+    color: #1D404D;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.salon-appointment-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.salon-appointment-actions button {
+    white-space: nowrap;
+}
+
+.appointment-status {
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.appointment-status.completed {
+    background-color: #D4ECE7;
+    color: #1D404D;
+}
+
+.appointment-status.cancelled {
+    background-color: #F5E3E3;
+    color: #A04444;
+}
+
+.salon-appointment-card.cancelled
+.salon-appointment-indicator {
+    background-color: #D4D4D4;
+}
+
+.salon-reservations-empty {
+    flex: 1;
+    min-height: 0;
+    box-sizing: border-box;
+    background-color: white;
+    border: 1px solid #D4D4D4;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    text-align: center;
+}
+.salon-reservations-empty h3 {
+    color: #1D404D;
+    font-size: 20px;
+    font-weight: 500;
+    margin: 0 0 10px;
+}
+
+.salon-reservations-empty p {
+    color: #777;
+    font-size: 15px;
+    margin: 0;
+}
+
+@media (max-width: 900px) {
+
+    .salon-appointment-card {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .salon-appointment-info {
+        min-width: 150px;
+    }
+
+    .salon-appointment-actions {
+        margin-left: auto;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .salon-appointment-card {
+        padding: 15px;
+    }
+
+    .salon-appointment-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+}

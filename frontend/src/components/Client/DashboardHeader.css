@@ -1,0 +1,38 @@
+.dashboard-header {
+    background-color: #1D404D;
+    color: white;
+    padding: 45px 40px;
+    border-radius: 16px;
+    flex-shrink: 0;
+}
+
+.dashboard-header-label {
+    color: #F7D81C;
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-size: 16px;
+}
+
+.dashboard-header h1 {
+    font-size: 30px;
+    font-weight: 500;
+    max-width: 1000px;
+    margin: 15px 0;
+    line-height: 1.2;
+}
+
+.dashboard-header p {
+    font-size: 18px;
+    color: #AAA3A3;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .dashboard-header {
+        padding: 30px 25px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 28px;
+    }
+}

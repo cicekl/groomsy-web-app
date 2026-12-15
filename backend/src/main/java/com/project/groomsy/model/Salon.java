@@ -2,6 +2,7 @@ package com.project.groomsy.model;
 
 import java.util.List;
 
+import jakarta.persistence.CascadeType;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -20,6 +21,10 @@ public class Salon {
     private String name;
     private String description;
 
+    public Long getId() {
+    return id;
+    }
+
     @OneToMany (mappedBy = "salon")
     private List<OpeningHours> openingHours;
 
@@ -29,6 +34,17 @@ public class Salon {
     @ManyToOne
     @JoinColumn(name = "owner_id")
     private ServiceProvider owner;
+
+    @OneToMany(mappedBy = "salon")
+    private List<Employee> employees;
+
+    public List<Employee> getEmployees() {
+        return employees;
+    }
+
+    public void setEmployees(List<Employee> employees) {
+        this.employees = employees;
+    }
 
     public String getName() {
         return name;
@@ -62,7 +78,15 @@ public class Salon {
         this.services = services;
     }
 
-    @OneToOne 
+    public ServiceProvider getOwner() {
+    return owner;
+}
+
+    public void setOwner(ServiceProvider owner) {
+        this.owner = owner;
+    }
+
+    @OneToOne (cascade = CascadeType.ALL)
     @JoinColumn(name = "address_id")
     private Address address;
 

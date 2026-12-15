@@ -1,0 +1,123 @@
+.add-salon-modal {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: 550px;
+    max-width: calc(100% - 40px);
+    max-height: 90dvh;
+    box-sizing: border-box;
+    padding: 35px;
+    border: none;
+    border-radius: 16px;
+    background-color: white;
+    color: #1D404D;
+    overflow-y: auto;
+}
+.add-salon-modal::backdrop {
+    background-color: rgba(0, 0, 0, 0.45);
+}
+
+.add-salon-modal h2 {
+    font-size: 26px;
+    font-weight: 500;
+    margin: 0 0 10px;
+}
+
+.add-salon-description {
+    color: #777;
+    font-size: 15px;
+    margin: 0 0 25px;
+}
+
+.add-salon-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.add-salon-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.add-salon-input-group label {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.add-salon-input-group input,
+.add-salon-input-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #D4D4D4;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    color: #1D404D;
+    background-color: white;
+}
+
+.add-salon-input-group textarea {
+    resize: vertical;
+}
+
+.add-salon-input-group input:focus,
+.add-salon-input-group textarea:focus {
+    outline: none;
+    border-color: #1D404D;
+}
+
+.add-salon-address-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 15px;
+}
+
+.add-salon-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.add-salon-error {
+    color: #C0392B;
+    font-size: 14px;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .add-salon-modal {
+        padding: 25px;
+    }
+
+    .add-salon-address-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+.add-employee-name-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+@media (max-width: 600px) {
+    .add-employee-name-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+.add-salon-input-group input[type="number"] {
+    appearance: textfield;
+    -moz-appearance: textfield;
+}
+
+.add-salon-input-group input[type="number"]::-webkit-inner-spin-button,
+.add-salon-input-group input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}

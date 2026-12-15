@@ -28,6 +28,17 @@ public class Pet {
 
     protected Pet() {}
 
+    public Pet(String petName, String petBreed, String petSize, Client client) {
+    this.petName = petName;
+    this.petBreed = petBreed;
+    this.petSize = petSize;
+    this.client = client;
+    }
+
+    public Long getId() {
+        return id;
+    }
+
     public String getPetName() {
         return petName;
     }

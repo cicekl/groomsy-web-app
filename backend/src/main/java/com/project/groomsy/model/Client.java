@@ -19,8 +19,8 @@ public class Client extends User{
     }
 
      public Client(String firstName, String lastName, String email,
-                  String phoneNumber, UserRole userRole) {
-        super(firstName, lastName, email, phoneNumber, userRole);
+                  String phoneNumber, String password) {
+        super(firstName, lastName, email, phoneNumber, UserRole.CLIENT, password);
     }
 
     public List<Pet> getPets() {

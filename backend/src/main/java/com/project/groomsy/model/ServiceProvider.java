@@ -14,8 +14,8 @@ public class ServiceProvider extends User {
         super();
     }
 
-    public ServiceProvider(String firstName, String lastName, String email, String phoneNumber, UserRole userRole) {
-        super(firstName, lastName, email, phoneNumber, userRole);
+    public ServiceProvider(String firstName, String lastName, String email, String phoneNumber, String password) {
+        super(firstName, lastName, email, phoneNumber, UserRole.SERVICE_PROVIDER, password);
     }
 
      public List<Salon> getSalons() {
